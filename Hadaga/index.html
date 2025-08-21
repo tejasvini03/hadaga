@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hadaga Tree / हडगा - Complete Guide</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <style>
+    :root {
+      --accent-color: #5c3d99;
+      --background-color: #f8f5ff;
+      --text-color: #2a2a2a;
+      --heading-color: #3d1b64;
+    }
+
+    body {
+      background-color: var(--background-color);
+      color: var(--text-color);
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.7;
+      margin: 0;
+      padding: 0;
+    }
+
+    .slider {
+      width: 90%;
+      max-width: 760px;
+      height: 420px;
+      position: relative;
+      margin: 22px auto;
+      overflow: hidden;
+      border-radius: 14px;
+      box-shadow: 0 0 18px rgba(0,0,0,0.25);
+      background: #fff;
+    }
+
+    .slides {
+      width: 400%;
+      height: 100%;
+      display: flex;
+      transition: transform 0.6s ease;
+    }
+
+    .slide { width: 25%; flex-shrink: 0; }
+    .slide img { width: 100%; height: 100%; object-fit: cover; }
+
+    input[type="radio"] { display: none; }
+
+    .navigation-manual {
+      position: absolute; bottom: 18px; width: 100%;
+      display: flex; justify-content: center; gap: 10px; z-index: 10;
+    }
+
+    .manual-btn {
+      width: 12px; height: 12px;
+      border: 2px solid #fff; border-radius: 50%;
+      cursor: pointer; transition: background 0.3s ease;
+      background: rgba(255,255,255,0.4);
+    }
+    .manual-btn:hover { background: #fff; }
+
+    #radio1:checked ~ .slides { transform: translateX(0); }
+    #radio2:checked ~ .slides { transform: translateX(-25%); }
+    #radio3:checked ~ .slides { transform: translateX(-50%); }
+    #radio4:checked ~ .slides { transform: translateX(-75%); }
+
+    #radio1:checked ~ .navigation-manual .manual-btn:nth-child(1),
+    #radio2:checked ~ .navigation-manual .manual-btn:nth-child(2),
+    #radio3:checked ~ .navigation-manual .manual-btn:nth-child(3),
+    #radio4:checked ~ .navigation-manual .manual-btn:nth-child(4) {
+      background: #fff;
+    }
+
+    h1, h2 {
+      font-family: 'Merriweather', serif;
+      color: var(--heading-color);
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    header {
+      background: linear-gradient(90deg, #7b5cd6 0%, #5c3d99 100%);
+      color: white;
+      padding: 2.2rem 1rem;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    header h1 { font-size: 2.4rem; margin-bottom: 0.35rem; }
+
+    main { max-width: 980px; margin: 2rem auto; padding: 0 1rem; }
+
+    section {
+      background: white;
+      border-radius: 14px;
+      box-shadow: 0 8px 16px rgba(92, 61, 153, 0.2);
+      padding: 1.8rem 2rem;
+      margin-bottom: 2.4rem;
+      transition: transform 0.5s ease, opacity 0.6s ease;
+      opacity: 0; transform: translateY(20px);
+    }
+    section.slide-in-left { opacity: 1; transform: translateY(0); }
+
+    h2 {
+      border-bottom: 3px solid var(--accent-color);
+      padding-bottom: 0.35rem; margin-bottom: 1.2rem;
+    }
+
+    ul { list-style-type: disc; margin-left: 1.5rem; }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.2rem;
+      margin-top: 1.5rem;
+    }
+    .gallery img {
+      width: 100%; height: 260px; object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(90, 60, 140, 0.25);
+      transition: transform 0.25s ease;
+      cursor: pointer;
+    }
+    .gallery img:hover { transform: scale(1.04); }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Hadaga Tree (Vitex negundo) | हडगा वृक्ष मार्गदर्शक</h1>
+    <p>Medicinal shrub • Sacred significance • Cultural uses</p>
+
+    <div class="slider">
+      <input type="radio" name="radio-btn" id="radio1" checked>
+      <input type="radio" name="radio-btn" id="radio2">
+      <input type="radio" name="radio-btn" id="radio3">
+      <input type="radio" name="radio-btn" id="radio4">
+
+      <div class="slides">
+        <div class="slide">
+          <img src="https://i.pinimg.com/1200x/39/e0/ae/39e0ae24b41db5c466a784375ab6ee72.jpg" alt="Hadaga flowers">
+        </div>
+        <div class="slide">
+          <img src="https://i.pinimg.com/1200x/9a/1a/9e/9a1a9ecfd06020ff1f6ce57fabfbb070.jpg" alt="Vitex negundo leaves">
+        </div>
+        <div class="slide">
+          <img src="https://i.pinimg.com/736x/11/30/55/113055629e37037b64be1588ce5e0469.jpg" alt="Hadaga fruits">
+        </div>
+        <div class="slide">
+          <img src="https://i.pinimg.com/736x/02/80/48/02804803810efb64da715f1cbc4ffedc.jpg" alt="Hadaga tree full view">
+        </div>
+      </div>
+
+      <div class="navigation-manual">
+        <label for="radio1" class="manual-btn"></label>
+        <label for="radio2" class="manual-btn"></label>
+        <label for="radio3" class="manual-btn"></label>
+        <label for="radio4" class="manual-btn"></label>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>About Hadaga Tree</h2>
+      <dl>
+        <dt>Scientific Name:</dt>
+        <dd><em>Vitex negundo</em></dd>
+
+        <dt>Common Names:</dt>
+        <dd>Five-leaved Chaste Tree, Nirgundi, हडगा</dd>
+
+        <dt>Maximum Height:</dt>
+        <dd>2–8 meters (as a shrub or small tree)</dd>
+
+        <dt>Native Region:</dt>
+        <dd>Asia and Africa (widely found in India)</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Introduction / परिचय</h2>
+      <p>
+        Hadaga (Vitex negundo) is a sacred and medicinal plant found across India. It is a large aromatic shrub with purple flowers and five leaflets. Traditionally, it is used in Ayurvedic medicine and holds cultural importance, especially during Holi when its flowers are offered in rituals.
+      </p>
+      <hr>
+      <p>
+        हडगा (Vitex negundo) हा भारतात आढळणारा एक पवित्र व औषधी वनस्पती आहे. हा सुगंधी, मोठा झुडूप असून त्याला जांभळटसर फुले व पाच पानांचा गुच्छ असतो. आयुर्वेदिक औषधांमध्ये याचा उपयोग होतो. होळीच्या सणात हडग्याची फुले पूजेसाठी वापरली जातात.
+      </p>
+    </section>
+
+    <section>
+      <h2>Botanical Characteristics / वनस्पतीशास्त्रीय वैशिष्ट्ये</h2>
+      <ul>
+        <li>Shrub or small tree, aromatic in nature.</li>
+        <li>Leaves palmately compound with 3–5 lance-shaped leaflets.</li>
+        <li>Flowers small, bluish-purple, in clusters.</li>
+        <li>Fruits are small, blackish drupes.</li>
+        <li>Hardy plant that grows in dry and wasteland regions.</li>
+      </ul>
+      <hr>
+      <ul>
+        <li>झुडूप किंवा लहान झाड, सुगंधी स्वभावाचे.</li>
+        <li>पाने ३–५ पानांचे गुच्छ, भाल्यासारखी पाने.</li>
+        <li>फुले लहान, निळसर-जांभळी व गुच्छात येतात.</li>
+        <li>फळे लहान, काळसर रंगाची व दाण्यासारखी.</li>
+        <li>कोरड्या व उघड्या जागी सहज वाढणारा कणखर वनस्पती.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Uses & Importance / उपयोग आणि महत्त्व</h2>
+      <p>
+        Hadaga is widely used in Ayurveda for treating fever, cough, cold, joint pain, and skin diseases. Its leaves are used in fumigation to repel mosquitoes and insects. The plant is considered sacred and is associated with cultural rituals like Holi. It is also valued for its environmental role in preventing soil erosion.
+      </p>
+      <hr>
+      <p>
+        हडग्याचा उपयोग आयुर्वेदात ताप, खोकला, सर्दी, सांधेदुखी व त्वचारोगांवर केला जातो. पाने धुरीसाठी वापरून डास व कीटक दूर केले जातात. होळीच्या सणात हडग्याला धार्मिक महत्त्व आहे. तसेच मातीची धूप रोखण्यासाठीही हे झाड उपयुक्त आहे.
+      </p>
+    </section>
+
+    <section>
+      <h2>Photo Gallery / छायाचित्रे</h2>
+      <div class="gallery">
+        <img src="https://i.pinimg.com/736x/69/96/89/6996890f6381f7080ea5d1e2255f4074.jpg" alt="Hadaga flowers" loading="lazy" />
+        <img src="https://i.pinimg.com/736x/eb/c7/25/ebc7256809f0fd60793e837e0b9d50e5.jpg" alt="Hadaga leaves" loading="lazy" />
+        <img src="https://i.pinimg.com/1200x/0c/9d/4f/0c9d4fdb8501488ffff033065a3783c3.jpg" alt="Hadaga fruits" loading="lazy" />
+        <img src="https://i.pinimg.com/736x/75/e3/5e/75e35e486d9834fa3cf144929372de5a.jpg" alt="Hadaga tree full view" loading="lazy" />
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const sections = document.querySelectorAll('section');
+    function checkSlide() {
+      const triggerBottom = window.innerHeight * 0.88;
+      sections.forEach(section => {
+        const sectionTop = section.getBoundingClientRect().top;
+        if (sectionTop < triggerBottom) section.classList.add('slide-in-left');
+      });
+    }
+    window.addEventListener('scroll', checkSlide);
+    window.addEventListener('load', checkSlide);
+
+    let currentSlide = 1;
+    const totalSlides = 4;
+    const slideInterval = 3000;
+    function autoSlide() {
+      setInterval(() => {
+        currentSlide = (currentSlide % totalSlides) + 1;
+        const radio = document.getElementById(`radio${currentSlide}`);
+        if (radio) radio.checked = true;
+      }, slideInterval);
+    }
+    window.addEventListener('load', autoSlide);
+  </script>
+</body>
+</html>
